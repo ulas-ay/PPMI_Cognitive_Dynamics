@@ -1,4 +1,4 @@
-# Cognitive transitions and dementia in Parkinson's disease
+# Cognitive transitions and dementia in Parkinson's diseasee
 
 R analysis scripts for a longitudinal Parkinson's Progression Markers Initiative (PPMI) study of clinical and test-based cognitive classifications, incident dementia, cognitive history and striatal dopamine transporter (DAT) binding.
 

@@ -120,6 +120,6 @@ The original analysis distinguishes observed clinical transitions from model-bas
 
 This consolidated repository was checked against the supplied source archive for preservation of analysis code and figure sections. The result-file paths and removal of spreadsheet/CSV export calls have been checked statically. Execution, R parsing and numerical equality have not been independently verified because R and the authorised input workbook were unavailable. Before public release, rerun the scripts in the original R environment and compare the numerical result objects and figures with the reference outputs.
 
-## Privacy
+## Disclaimer
 
-Do not commit the curated workbook, participant-level risk sets, fitted model objects, audit exports or other derived outputs without checking the PPMI data-use requirements. Some model objects and result objects contain participant identifiers or individual-level data. The `.gitignore` is deliberately conservative and excludes local data and outputs, but it does not remove files already tracked by Git or guarantee de-identification. Review `git status` before every public commit.
+This repository provides analysis code only. It does not redistribute PPMI data and does not replace the official PPMI documentation, data dictionary, or data-use agreement.
